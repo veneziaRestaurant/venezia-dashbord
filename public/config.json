@@ -1,0 +1,6 @@
+{
+  "restaurant": "Venezia",
+  "timezone": "Europe/Vienna",
+  "apiUrl": "",
+  "refreshMinutes": 2
+}
