@@ -1,6 +1,6 @@
 {
   "restaurant": "Venezia",
   "timezone": "Europe/Vienna",
-  "apiUrl": "",
+  "apiUrl": "https://script.google.com/macros/s/AKfycbw8whinZ2vamHrzFukv6scKH7z3Xw4uuG7zcAwZugZEsVAwbNgwfeEo2ssK08m62Dw/exec",
   "refreshMinutes": 2
 }
